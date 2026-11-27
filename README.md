@@ -4,6 +4,8 @@
 
 # GOOSE WebApp 🪿
 
+本项目停止维护，谢谢。
+
 基于 [GOOSE](https://github.com/leostudiooo/GOOSE) 项目的现代化渐进式 Web 应用
 
 ![GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)
